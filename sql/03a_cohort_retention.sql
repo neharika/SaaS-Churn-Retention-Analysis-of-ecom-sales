@@ -1,6 +1,4 @@
 
-
-
 -- ============================================================
 -- M3: COHORT RETENTION ANALYSIS
 -- Cohort definition: Original company signup month
@@ -241,11 +239,10 @@ SELECT
         100.0 * active_paid_companies
         / NULLIF(ever_paid_companies, 0),
         2
-    ) AS eventual_paid_cohort_pct
+    ) AS activated_cohort_paid_pct
 
 FROM cohort_retention
 
 ORDER BY
     cohort_month,
     month_offset;
-
