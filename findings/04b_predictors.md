@@ -134,5 +134,3 @@ Potential explanations include account-management activity, technical troublesho
 The corrected time-aligned analysis shows higher average recorded engagement and support activity around churn events than among their matched active comparators. Export, login, and high-priority support-ticket activity show some of the largest observed differences.
 
 Importantly, the findings do not support using lower event volume or greater event recency as standalone churn-warning indicators. Higher technical or administrative activity may also represent troubleshooting or account-management behaviour rather than healthy product adoption.
-
-**Recommendation for M5:** Prioritize investigation of export activity, login activity, technical activity, and high-priority support tickets as candidate behavioural indicators. Do not treat these measures as validated churn predictors. Further analysis should examine event-level distributions, account context, and statistical uncertainty while accounting for repeated companies and comparator reuse before operationalizing any monitoring rules.
